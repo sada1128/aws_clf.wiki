@@ -43,5 +43,23 @@ License Manager自体は無料
 
 AWSおよびオンプレミスを含むハイブリッド環境向けのオペレーションハブ
 
+SSM Agent　オンプレミスサーバにインストールすることでSystems Managerから管理可能に
+Session Manager
+Run Command
+State Manager
+Patch Manager
+Quick Setup
 
+* AWS Health
+
+パフォーマンス変更や障害があった場合情報提供する。
+AWS Personal Health Dashboardでユーザが影響を受けているものを確認できる
+
+* AWS CloudFormation
+
+AWSおよびサードパティのリソースをテンプレートに定義し、モデル化、プロビジョニング、管理を自動化
+
+* AWS Budgets
+
+予算の閾値を超える・超えそうな場合にアラートを出す
 
