@@ -12,6 +12,8 @@ StackSetsを使うことで個々のユーザにIAMロールを指定する必�
 * AWS CloudTrail
 
 OUのすべてのアカウントの証跡を取得できる
+いつ、だれが、なにをしたのかを記録、
+管理イベント（セキュリティグループの設定、デバイス登録）、データイベント（S3バケットへの操作、Lambda関数の実行）
 
 * AWS Service Catalog
 
@@ -21,10 +23,25 @@ OUのすべてのアカウントの証跡を取得できる
 
 運用監視サービス、
 
-1. CloudWatch Logs
-2. CloudWatch Events
+1. CloudWatch Logs　保存期間は1日～10年間、無制限に設定可能、
+2. CloudWatch Events　イベントとルール（メトリクスが閾値を超えた）に基づき、ターゲット（AWSリソース）に対しアクションを起こす
 3. CloudWatch Alarms
 4. CloudWatch Logs Insights クエリ言語で検索・分析
 5. CloudWatch Dashboards
+
+* AWS Config
+
+AWSリソースの構成変更、Ec2インスタンス上のソフトウェア設定変更、セキュリティグループの関連付け変更などをログとして取得するサービス、
+Configルールを設定して準拠状況を確認できる
+
+* AWS License Manager
+
+ライセンスの使用状況、期限、などを管理・可視化
+License Manager自体は無料
+
+* AWS Systems Manager
+
+AWSおよびオンプレミスを含むハイブリッド環境向けのオペレーションハブ
+
 
 
