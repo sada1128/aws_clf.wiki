@@ -27,3 +27,23 @@
 
 AssumeRole
 PassRole
+
+# AWS Key Management Service
+暗号化キーの作成と制御を容易にするマネージドサービス
+CMK（Customer Master Key）でキーを生成・管理する
+
+カスタマー管理のCMK、AWSユーザが作成管理
+AWS管理のCMK　AWSが作成、管理する
+
+３６５日に１度、キーマテリアルをローテーションする、古いキーマテリアルも保存される
+
+# AWS Certificate Manager
+
+Webサイトやアプリケーションを保護するSSL/TLS証明書を管理
+CloudFront, Elastic Load Balancing, API Gatewayに証明書をインポートして登録できる
+
+# Amazon Cognito
+
+Webアプリケーションやモバイルアプリケーションのサインイン機能
+サインアップ・サインインイベントをトリガーにAWS Lambda関数を実行、イベントロギングをS3に保存できる
+
