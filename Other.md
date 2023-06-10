@@ -10,3 +10,7 @@ AWS Migration Hubを利用することで、AWSの提供する移行関連のツ
 # AWS Database Migration Service （DMS）
 
 オンプレミス環境とAWS間やAWSのデータベース間の移行をサポートするデータベース移行支援サービス
+
+# AWS CloudShell
+
+コマンド実行が可能なコマンドラインツール
