@@ -45,6 +45,7 @@ License Manager自体は無料
 # AWS Systems Manager
 
 AWSおよびオンプレミスを含むハイブリッド環境向けのオペレーションハブ
+AWSで利用しているインフラストラクチャを可視化し、制御するためのサービス
 
 SSM Agent　オンプレミスサーバにインストールすることでSystems Managerから管理可能に
 Session Manager
